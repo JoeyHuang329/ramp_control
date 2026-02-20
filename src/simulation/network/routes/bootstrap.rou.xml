@@ -1,0 +1,5 @@
+<routes>
+    <vType id="t" minGap="2.5"/>
+    <route id="r_dummy" edges="E_Storage_1"/>
+    <vehicle id="v_dummy" type="t" route="r_dummy" depart="0"/>
+</routes>

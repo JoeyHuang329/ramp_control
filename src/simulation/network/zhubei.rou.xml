@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<routes>
+    <vType id="passenger" guiShape="passenger" tau="0.85" minGap="1.8" accel="2.9" decel="4.5" sigma="0.5"/>
+    <vType id="truck" vClass="truck" guiShape="truck" tau="0.85" minGap="1.8" accel="2.9" decel="4.5" sigma="0.5"/>
+    <route id="route_flow_ramp_main" edges="E_Upstream_Source_1 E_Upstream_Source_2 E_Storage_1 E_Ramp_A E_Ramp_Unified E_Ramp_Unified_Remained E_Main_Merge E_afterMerge E_Main_Down"/>
+    <flow id="flow_ramp_main" type="passenger" route="route_flow_ramp_main" begin="0" end="3600" number="2200"/>
+    <route id="route_flow_cross_NS" edges="E_Cross_North_In E_Cross_South_Out"/>
+    <flow id="flow_cross_NS" type="passenger" route="route_flow_cross_NS" begin="0" end="3600" number="800"/>
+    <route id="route_flow_cross_SN" edges="E_Cross_South_In E_Cross_North_Out"/>
+    <flow id="flow_cross_SN" type="passenger" route="route_flow_cross_SN" begin="0" end="3600" number="800"/>
+</routes>

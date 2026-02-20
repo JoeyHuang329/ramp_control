@@ -1,0 +1,28 @@
+# --- 系統與虛擬環境 ---
+venv/
+.venv/
+.env
+.vscode/
+.idea/
+
+# --- 數據資料庫 (你指定要排除的) ---
+data/raw/202511*/
+data/sumo_map/map.osm
+
+# --- 其他自動生成的數據與結果 ---
+data/evaluation_results/
+data/processed/
+logs/
+results/
+src/simulation/results/
+src/simulation/network/e1_*.xml
+src/simulation/network/e2_output.xml
+
+# --- Python 快取 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# --- 模型權重 (通常很大，建議備份在本地而非 Git) ---
+models/*.pth

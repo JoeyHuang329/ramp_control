@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-13T02:04:19.738383+08:00 by Eclipse SUMO netedit 1.26.0
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Detectors -->
+    <inductionLoop id="D_Main_Down_1" lane="E_Main_Down_3" pos="1667.91" period="300.00" file="e1_3.xml"/>
+    <inductionLoop id="D_Main_Down_2" lane="E_Main_Down_2" pos="1668.06" period="300.00" file="e1_2.xml"/>
+    <inductionLoop id="D_Main_Down_3" lane="E_Main_Down_1" pos="1668.05" period="300.00" file="e1_1.xml"/>
+    <inductionLoop id="D_Main_Down_4" lane="E_Main_Down_0" pos="1668.16" period="300.00" file="e1_0.xml"/>
+    <inductionLoop id="D_Main_Up_1" lane="E_Main_Up_3" pos="62.37" period="300.00" file="e1_3.xml"/>
+    <inductionLoop id="D_Main_Up_2" lane="E_Main_Up_2" pos="62.26" period="300.00" file="e1_2.xml"/>
+    <inductionLoop id="D_Main_Up_3" lane="E_Main_Up_1" pos="62.12" period="300.00" file="e1_0.xml"/>
+    <inductionLoop id="D_Main_Up_4" lane="E_Main_Up_0" pos="62.26" period="300.00" file="e1_1.xml"/>
+    <inductionLoop id="D_Ramp_A_Queue" lane="E_Ramp_A_0" pos="73.83" period="300.00" file="e1_0.xml"/>
+    <inductionLoop id="D_Ramp_B_Queue" lane="E_Ramp_B_0" pos="29.25" period="300.00" file="e1_1.xml"/>
+    <inductionLoop id="D_Ramp_Stop_A" lane="E_Ramp_Unified_0" pos="75.12" period="300.00" file="e1_0.xml"/>
+    <inductionLoop id="D_Ramp_Stop_B" lane="E_Ramp_Unified_1" pos="74.90" period="300.00" file="e1_1.xml"/>
+    <!-- Shapes -->
+    <poly id="po_0" color="red" fill="0" layer="0.00" shape="5693.345818,5253.889818 5692.424065,5252.259025 5702.492441,5246.728509 5693.345818,5253.889818"/>
+</additional>

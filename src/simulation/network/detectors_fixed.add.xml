@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<additional>
+    <inductionLoop id="D_Main_Up_1" lane="289246485_3" pos="60.00" period="300.00" file="e1_output.xml"/>
+    <inductionLoop id="D_Main_Up_2" lane="289246485_2" pos="60.00" period="300.00" file="e1_output.xml"/>
+    <inductionLoop id="D_Main_Up_3" lane="289246485_1" pos="60.00" period="300.00" file="e1_output.xml"/>
+    <inductionLoop id="D_Main_Up_4" lane="289246485_0" pos="60.00" period="300.00" file="e1_output.xml"/>
+    <inductionLoop id="D_Main_Down_1" lane="327353890_3" pos="100.00" period="300.00" file="e1_output.xml"/>
+    <inductionLoop id="D_Main_Down_2" lane="327353890_2" pos="100.00" period="300.00" file="e1_output.xml"/>
+    <inductionLoop id="D_Main_Down_3" lane="327353890_1" pos="100.00" period="300.00" file="e1_output.xml"/>
+    <inductionLoop id="D_Main_Down_4" lane="327353890_0" pos="100.00" period="300.00" file="e1_output.xml"/>
+    <laneAreaDetector id="D_Ramp_A_Queue" lane="267003225#0_0" pos="0" length="50" period="300.00" file="e2_output.xml"/>
+    <laneAreaDetector id="D_Ramp_B_Queue" lane="30104921#0_0" pos="0" length="50" period="300.00" file="e2_output.xml"/>
+</additional>

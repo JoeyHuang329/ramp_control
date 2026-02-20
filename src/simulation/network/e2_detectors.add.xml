@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<additional>
+    <laneAreaDetector id="e2_E_Cross_North_In_0" lane="E_Cross_North_In_0" pos="0" length="305.21" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="cross_jam"/>
+    <laneAreaDetector id="e2_E_Cross_North_In_1" lane="E_Cross_North_In_1" pos="0" length="305.21" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="cross_jam"/>
+    <laneAreaDetector id="e2_E_Cross_South_In_0" lane="E_Cross_South_In_0" pos="0" length="310.31" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="cross_jam"/>
+    <laneAreaDetector id="e2_E_Cross_South_In_1" lane="E_Cross_South_In_1" pos="0" length="310.31" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="cross_jam"/>
+    <laneAreaDetector id="e2_E_Storage_1_0" lane="E_Storage_1_0" pos="0" length="79.95" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="ramp_queue"/>
+    <laneAreaDetector id="e2_E_Storage_1_1" lane="E_Storage_1_1" pos="0" length="79.95" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="ramp_queue"/>
+    <laneAreaDetector id="e2_E_Storage_1_2" lane="E_Storage_1_2" pos="0" length="79.95" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="ramp_queue"/>
+    <laneAreaDetector id="e2_E_Storage_1_3" lane="E_Storage_1_3" pos="0" length="79.95" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="ramp_queue"/>
+    <laneAreaDetector id="e2_E_Storage_2_0" lane="E_Storage_2_0" pos="0" length="134.56" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="ramp_queue"/>
+    <laneAreaDetector id="e2_E_Storage_2_1" lane="E_Storage_2_1" pos="0" length="134.56" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="ramp_queue"/>
+    <laneAreaDetector id="e2_E_Storage_2_2" lane="E_Storage_2_2" pos="0" length="134.56" freq="60" file="../results/e2_output.xml" friendlyPos="true" name="ramp_queue"/>
+</additional>
